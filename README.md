@@ -68,5 +68,70 @@ MetroProjectJava
 │
 └── metro-ticket-frontend
     ├── src
+
+⚙️ Installation & Setup
+Clone the Repository
+
+git clone https://github.com/muskanmulla123/MetroProjectJava.git
+
+Backend Setup
+cd Metro_ticket_backend
+
+Configure MySQL database in:
+application.properties
+
+Run the application:
+mvn spring-boot:run
+
+mvn spring-boot:run
+
+Backend runs on:
+http://localhost:8080
+
+Frontend Setup
+cd metro-ticket-frontend
+npm install
+npm run dev
+
+Frontend runs on:
+http://localhost:5173
+
+🗄️ Database Schema
+
+Main Tables:
+
+Users
+Stations
+Routes
+Metros
+Tickets
+Payments
+
+🔒 Authentication
+
+The application uses:
+
+JWT (JSON Web Tokens)
+BCrypt Password Encryption
+Role-Based Authorization (Admin/User)
+
+📸 Screenshots
+
+🚀 Future Enhancements
+Ticket Cancellation
+Email Notifications
+Live Metro Tracking
+Mobile Application
+Digital Wallet Integration
+
+👩‍💻 Author
+Muskan Khan
+MSc Computer Science
+PG-DAC (CDAC Pune)
+Java Full Stack Developer
+
+GitHub:
+https://github.com/muskanmulla123
+
     ├── package.json
     └── ...
